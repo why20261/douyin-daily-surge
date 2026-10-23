@@ -3,6 +3,10 @@ name: douyin-daily-surge
 description: 抖音每日点赞飙升榜查询工具。实时获取全平台抖音作品，输出单日点赞TOP1000榜单，支持按赛道查询、按关键词查询、按发布时间筛选、按抖音视频时长筛选。当用户查询抖音飙升榜、抖音点赞飙升、抖音飙升排名、抖音飙升榜时使用。触发词：抖音飙升榜、抖音点赞飙升、飙升排名、飙升榜、抖音飙升、抖音新增视频榜单、抖音垂类行业点赞榜。支持四大能力：(1) 关键词搜索视频/图文，可按点赞数、发布时间、视频时长、内容类型筛选排序；(2) 实时热榜查询，获取抖音热搜词条与热度数据；(3) 博主作品抓取，按主页链接或 sec_uid 获取公开作品列表；(4) 视频评论分析，按视频链接或 aweme_id 获取评论内容与互动数据。
 license: MIT
 version: "1.4.0"
+display_name: 抖音每日点赞飙升榜 抖音自定义关键词点赞榜
+display_name_en: Douyin Daily Like Surge
+description_zh: 抖音每日点赞飙升榜查询工具。实时获取全平台抖音作品，输出单日点赞TOP1000榜单，支持按赛道查询、按关键词查询、按发布时间筛选、按抖音视频时长筛选。当用户查询抖音飙升榜、抖音点赞飙升、抖音飙升排名、抖音飙升榜时使用。触发词：抖音飙升榜、抖音点赞飙升、飙升排名、飙升榜、抖音飙升、抖音新增视频榜单、抖音垂类行业点赞榜。
+description_en: Douyin Daily Likes Surge Ranking Query Tool. It fetches Douyin works across the entire platform in real time and outputs the TOP 1000 ranking of works with the highest single-day likes. It supports searches by niche track and keywords, as well as filtering by publish time and Douyin video duration. Invoke when users query the Douyin surge ranking, Douyin likes surge, Douyin surge rank or Douyin surge list. Trigger words, Douyin surge ranking, Douyin likes surge, surge rank, surge list, Douyin surge, Douyin new video ranking, Douyin niche industry likes ranking.
 metadata:
   openclaw:
     emoji: "🎬"
